@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Luciana Saucedo — Psicóloga Organizacional</title>
+  <style>
+    :root{
+      --bg:#fff7fb;
+      --card:#fff;
+      --accent:#ffd7e6; /* soft pink */
+      --accent-2:#ffeef6;
+      --muted:#7a6b75;
+      --text:#3a2b35;
+      --glass: rgba(255,255,255,0.7);
+      --radius:14px;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,var(--bg),#fff);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:24px;
+      display:flex;
+      justify-content:center;
+      font-size:16px;
+      line-height:1.45;
+    }
+
+    .container{
+      max-width:1000px;
+      width:100%;
+      display:grid;
+      grid-template-columns: 320px 1fr;
+      gap:20px;
+      align-items:start;
+    }
+
+    /* mobile */
+    @media (max-width:880px){
+      .container{grid-template-columns:1fr; padding-bottom:40px}
+      header .avatar{width:110px;height:110px}
+      .top-actions{display:flex;gap:8px;flex-wrap:wrap}
+    }
+
+    /* left column */
+    .sidebar{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:20px;
+      box-shadow: 0 6px 20px rgba(64,0,50,0.06);
+      position:sticky;
+      top:24px;
+      height:fit-content;
+    }
+
+    .avatar{
+      width:140px;height:140px;border-radius:18px;
+      background:linear-gradient(180deg,var(--accent-2),var(--accent));
+      display:flex;align-items:center;justify-content:center;
+      font-weight:700;color:#6a4452;
+      font-size:28px;margin:0 auto 16px;
+      box-shadow: inset 0 -6px 18px rgba(255,255,255,0.6);
+    }
+    h1{font-size:20px;margin:6px 0;text-align:center}
+    p.role{margin:0;text-align:center;color:var(--muted);font-weight:600}
+
+    .contact{
+      margin-top:18px;font-size:14px;
+      display:grid;gap:8px;
+    }
+    .contact-item{display:flex;gap:10px;align-items:center}
+    .chip{background:var(--accent-2);padding:6px 8px;border-radius:8px;font-weight:600;color:#6a4452}
+    .links a{color:var(--text);text-decoration:none;border-bottom:1px dashed rgba(0,0,0,0.06)}
+    .skills{
+      margin-top:18px;
+      display:flex;flex-wrap:wrap;gap:8px;
+    }
+    .skill{background:linear-gradient(180deg, #fff, var(--accent-2));padding:8px 10px;border-radius:10px;font-weight:600;font-size:13px;color:#6a4452}
+
+    /* right column (main) */
+    .main{
+      background:transparent;
+    }
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      padding:20px;
+      margin-bottom:18px;
+      box-shadow: 0 6px 20px rgba(64,0,50,0.04);
+    }
+    .section-title{
+      display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;
+    }
+    .section-title h2{font-size:16px;margin:0}
+    .timeline{display:grid;gap:12px}
+    .item{
+      padding:12px;border-radius:12px;background:linear-gradient(180deg,rgba(255,240,246,0.8),#fff);
+      border:1px solid rgba(230,200,220,0.6)
+    }
+    .muted{color:var(--muted);font-size:13px}
+    .bold{font-weight:700;color:#6a4452}
+
+    /* CTA footer */
+    .actions{
+      display:flex;gap:12px;margin-top:12px;flex-wrap:wrap;
+    }
+    .btn{
+      background:var(--accent);
+      border:none;padding:10px 14px;border-radius:12px;font-weight:700;
+      box-shadow: 0 6px 18px rgba(230,160,190,0.12);
+      cursor:pointer;color:#5f3241;
+    }
+    .btn.ghost{
+      background:transparent;border:1px dashed rgba(120,90,100,0.1)
+    }
+
+    /* small details */
+    .tag{font-size:12px;color:#6a4452;background:var(--accent-2);padding:6px 8px;border-radius:10px;margin-left:8px}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+
+    <!-- LEFT: profile summary -->
+    <aside class="sidebar" aria-label="Perfil">
+      <div class="avatar" aria-hidden="true">LS</div>
+      <h1>Luciana Saucedo</h1>
+      <p class="role">Estudiante de Psicología Organizacional — 5to semestre</p>
+
+      <div class="contact" aria-label="Contacto">
+        <div class="contact-item"><span class="chip">Tel</span><span aria-hidden="true">***</span></div>
+        <div class="contact-item"><span class="chip">Dirección</span><span aria-hidden="true">***</span></div>
+        <div class="contact-item"><span class="chip">Email</span>
+          <a href="mailto:tucorreo@example.com" title="Enviar correo">tucorreo@example.com</a>
+        </div>
+        <div class="contact-item links"><span class="chip">LinkedIn</span>
+          <a href="https://www.linkedin.com/in/luciana-saucedo-347517367" target="_blank" rel="noopener">linkedin.com/in/luciana-saucedo-347517367</a>
+        </div>
+      </div>
+
+      <div style="margin-top:16px">
+        <div class="muted" style="font-weight:700;margin-bottom:8px">Habilidades clave</div>
+        <div class="skills" role="list">
+          <div class="skill" role="listitem">Evaluación psicológica</div>
+          <div class="skill" role="listitem">Intervención psicoeducativa</div>
+          <div class="skill" role="listitem">Test Bender / RIAM</div>
+          <div class="skill" role="listitem">Primeros Auxilios Psicológicos</div>
+          <div class="skill" role="listitem">Talleres de Inteligencia Emocional</div>
+          <div class="skill" role="listitem">Investigación comunitaria</div>
+        </div>
+      </div>
+
+      <div style="margin-top:16px">
+        <div class="muted" style="font-weight:700;margin-bottom:8px">Perfil breve</div>
+        <div class="muted">Estudiante avanzada de Psicología Organizacional con experiencia práctica en evaluaciones, talleres psicoeducativos y trabajo comunitario. Ganadora de la beca “100 Mejores” (40% — 2022). Interés en intervención clínica breve, psicología organizacional y proyectos sociales.</div>
+      </div>
+    </aside>
+
+    <!-- RIGHT: main content -->
+    <main class="main" aria-label="Contenido principal">
+
+      <header class="card" aria-labelledby="about-title">
+        <div class="section-title">
+          <h2 id="about-title">Sobre mí</h2>
+          <span class="tag">Psicología · Evaluación · Intervención</span>
+        </div>
+        <p class="muted">Soy Luciana Saucedo, estudiante de Psicología Organizacional (5to semestre). He realizado prácticas psicoeducativas y clínicas, he participado en ferias de salud aplicando pruebas para detección de TDAH en universitarios y he trabajado en proyectos de investigación comunitaria. Me apasiona diseñar intervenciones que conecten teoría y práctica para mejorar el bienestar individual y organizacional.</p>
+        <div class="actions" aria-hidden="false" style="margin-top:12px">
+          <button class="btn">Descargar CV (PDF)</button>
+          <button class="btn ghost" onclick="window.print()">Imprimir</button>
+        </div>
+      </header>
+
+      <section class="card" aria-labelledby="exp-title">
+        <div class="section-title">
+          <h2 id="exp-title">Experiencia y prácticas</h2>
+          <span class="muted">Prácticas y participación</span>
+        </div>
+
+        <div class="timeline" role="list">
+          <div class="item" role="listitem">
+            <div class="bold">Prácticas Psicoeducativas — Colegio Gastón Guillaux</div>
+            <div class="muted">Facilitadora (talleres sobre relaciones afectivas e inteligencia emocional)</div>
+            <p>Diseñé y facilité dinámicas participativas para adolescentes orientadas a promover habilidades socioemocionales y relaciones saludables.</p>
+          </div>
+
+          <div class="item" role="listitem">
+            <div class="bold">Prácticas Clínicas — Centro Terapéutico Municipal</div>
+            <div class="muted">Apoyo en evaluaciones y acompañamiento</div>
+            <p>Apoyé en procesos de evaluación psicológica y acompañamiento bajo supervisión clínica.</p>
+          </div>
+
+          <div class="item" role="listitem">
+            <div class="bold">Feria de Salud – Evaluación para TDAH (2025)</div>
+            <div class="muted">Evaluadora</div>
+            <p>Participé aplicando pruebas y protocolos para detectar síntomas de TDAH en población universitaria.</p>
+          </div>
+
+          <div class="item" role="listitem">
+            <div class="bold">Aplicación de test psicológicos</div>
+            <div class="muted">Bender, RIAM y otras pruebas</div>
+            <p>Experiencia en aplicación e interpretación básica de herramientas psicométricas para distintos grupos etarios.</p>
+          </div>
+
+          <div class="item" role="listitem">
+            <div class="bold">Prácticas de investigación — Comunidad Ayorea</div>
+            <div class="muted">Trabajo de campo en Psicología Cultural</div>
+            <p>Participé en actividades de investigación comunitaria, con enfoque en metodología participativa y respeto cultural.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="edu-title">
+        <div class="section-title">
+          <h2 id="edu-title">Formación académica</h2>
+          <span class="muted">Universidad y logros</span>
+        </div>
+        <div class="timeline">
+          <div class="item">
+            <div class="bold">Psicología Organizacional — Universidad Privada (UPB)</div>
+            <div class="muted">5to semestre</div>
+            <p>Formación en procesos organizacionales, evaluación y diseño de intervenciones psicosociales. Participante activa en proyectos académicos y actividades prácticas.</p>
+          </div>
+
+          <div class="item">
+            <div class="bold">Beca “100 Mejores”</div>
+            <div class="muted">2022 — 40% de beca</div>
+            <p>Reconocimiento por rendimiento académico y compromiso estudiantil.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="projects-title">
+        <div class="section-title">
+          <h2 id="projects-title">Proyectos & trabajos relevantes</h2>
+          <span class="muted">Intervenciones y actividades</span>
+        </div>
+
+        <div class="timeline">
+          <div class="item">
+            <div class="bold">Talleres de inteligencia emocional y relaciones afectivas</div>
+            <div class="muted">Diseño y ejecución</div>
+            <p>Creación de materiales didácticos y sesiones interactivas para adolescentes, con evaluación de impacto cualitativa.</p>
+          </div>
+
+          <div class="item">
+            <div class="bold">Trabajo con adultos mayores</div>
+            <div class="muted">Aplicación de instrumentos y apoyo</div>
+            <p>Experiencia en la aplicación de test y en la interacción con población adulta mayor en contextos de evaluación.</p>
+          </div>
+
+          <div class="item">
+            <div class="bold">Actividad de negociación (Expobodas)</div>
+            <div class="muted">Participación académica</div>
+            <p>Trabajo práctico en negociación con proveedores, análisis de cotizaciones y simulaciones formales.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="skills-title">
+        <div class="section-title">
+          <h2 id="skills-title">Competencias</h2>
+          <span class="muted">Técnicas y blandas</span>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
+          <div class="item">
+            <div class="bold">Técnicas</div>
+            <ul class="muted" style="margin:8px 0 0 18px">
+              <li>Aplicación de pruebas (Bender, RIAM)</li>
+              <li>Evaluación TDAH en contextos masivos</li>
+              <li>Primeros Auxilios Psicológicos (PAP)</li>
+              <li>Análisis de cotizaciones y negociación</li>
+            </ul>
+          </div>
+          <div class="item">
+            <div class="bold">Blandas</div>
+            <ul class="muted" style="margin:8px 0 0 18px">
+              <li>Comunicación efectiva</li>
+              <li>Trabajo en equipo y liderazgo</li>
+              <li>Empatía y escucha activa</li>
+              <li>Organización y planificación</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <footer class="card" aria-label="Footer">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div>
+            <div class="muted">¿Te gustaría personalizar algo?</div>
+            <div class="muted" style="font-size:13px">Puedo actualizar colores, texto, o agregar tu foto y enlaces.</div>
+          </div>
+          <div style="text-align:right">
+            <div class="muted">Última actualización: <strong>19 nov 2025</strong></div>
+            <div style="margin-top:8px"><small class="muted">Diseño pensado para presentaciones académicas y portafolios profesionales</small></div>
+          </div>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- NOTAS: Reemplaza tucorreo@example.com por tu correo real. Teléfono y dirección están intencionalmente enmascarados con '***'. -->
+</body>
+</html>
